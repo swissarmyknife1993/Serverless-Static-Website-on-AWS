@@ -4,7 +4,7 @@ This project demonstrates how to deploy a secure, fast, and cost-effective stati
 
 The website is hosted in an S3 bucket and served to users globally through Amazon CloudFront, which provides low-latency content delivery and a free SSL certificate for HTTPS.
 
-**Live Site URL:** [dw1pgguf8y30oi.cloudfront.net](https://dw1pgguf8y30oi.cloudfront.net)
+**Live Site URL:** (dw1pguf8y30oi.cloudfront.net)
 
 ---
 
